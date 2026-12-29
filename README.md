@@ -1,5 +1,6 @@
+
 # NetKnife
-NetKnife
+<img width="1168" height="784" alt="netknife_icon" src="https://github.com/user-attachments/assets/f6ca2012-8048-47e8-9379-f6b9eab7e478" />
 # NetKnife (NK) — AI 网络运维小刀
 
 > by ivan · International Communication Instrument Co., Ltd.
